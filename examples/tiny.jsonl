@@ -1,0 +1,2 @@
+{"qid":"toy-add","prompt":"What is 1 + 1? Put the final answer in \\boxed{}.","answer":"2"}
+{"qid":"toy-multiply","prompt":"What is 2 times 3? Put the final answer in \\boxed{}.","answer":"6"}

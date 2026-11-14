@@ -1,0 +1,16 @@
+{
+  "model": "Qwen/Qwen3-4B-Thinking-2507",
+  "input": "examples/tiny.jsonl",
+  "output": "outputs/smoke",
+  "methods": ["full", "unweighted", "calconf"],
+  "system_prompt": "Please reason step by step, and put your final answer within \\boxed{}.",
+  "warmup_rollouts": 2,
+  "rollouts": 2,
+  "max_tokens": 128,
+  "max_model_len": 2048,
+  "window_size": 8,
+  "batch_size": 2,
+  "gpu_memory_utilization": 0.3,
+  "enforce_eager": true,
+  "seed": 42
+}

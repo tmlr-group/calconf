@@ -1,0 +1,14 @@
+{
+  "model": "Qwen/Qwen3-4B-Thinking-2507",
+  "input": "data/aime2025.jsonl",
+  "output": "outputs/aime2025",
+  "methods": ["full", "unweighted", "calconf"],
+  "system_prompt": "Please reason step by step, and put your final answer within \\boxed{}.",
+  "warmup_rollouts": 3,
+  "rollouts": 30,
+  "window_size": 256,
+  "topk": 20,
+  "quantile": 0.35,
+  "statistic": "min_window",
+  "seed": 42
+}
