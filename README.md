@@ -85,10 +85,12 @@ fields for other tasks. `--protocol coverage_completion` accepts variable rollou
 ## Citation
 
 ```bibtex
-@misc{jiang2026calconf,
-  title = {CalConf: Calibrated Confidence for Efficient Test-Time Reasoning},
+@inproceedings{jiang2026calconf,
+  title = {{CalConf}: Calibrated Confidence for Efficient Test-Time Reasoning},
   author = {Jiang, Tangyu and Wang, Haodi and Zhu, Yuanbing and Du, Xiaojiang and Jia, Xiaohua and Han, Bo},
-  year = {2026}
+  booktitle = {Advances in Neural Information Processing Systems},
+  year = {2026},
+  url = {https://neurips.cc/virtual/2026/poster/149464}
 }
 ```
 

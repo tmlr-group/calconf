@@ -19,7 +19,11 @@ authors: &authors
     given-names: Bo
     email: bhanml@comp.hkbu.edu.hk
 preferred-citation:
-  type: unpublished
+  type: conference-paper
   title: *title
   authors: *authors
+  collection-title: Advances in Neural Information Processing Systems
+  conference:
+    name: Conference on Neural Information Processing Systems (NeurIPS)
   year: 2026
+  url: https://neurips.cc/virtual/2026/poster/149464
